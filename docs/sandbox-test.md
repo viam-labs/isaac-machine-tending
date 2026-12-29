@@ -17,8 +17,9 @@ tests ran against an earlier private history of this repository, replaced by a s
 | Real time | `sim-world` status RTF 1.00087, loop 33.3 ms, 30 Hz render; sim/wall 0.980 over the whole run | RTF 1.0008 |
 
 Scene File SHA-256: 727392e6dd627ecbc1de69513adedfa69df8b7ced09768650cdde79df43bbe22, organization simulation-assets
-(`5abeed3c-7781-4841-997c-21dacf8f9837`). A rebuild with `scripts/build_assets.sh` from this repository gives the same
-SHA-256.
+(`5abeed3c-7781-4841-997c-21dacf8f9837`). A rebuild with `scripts/build_assets.sh` from this repository gives the
+same scene, but its SHA-256 can differ between build environments: a few USD files can write some numbers in a
+different format while every value stays the same.
 
 ## Checks (test 2)
 
